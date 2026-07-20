@@ -1,103 +1,85 @@
-### This repository is Archived ###
-We have decided to shutdown the project indefinitely ([details](https://xdaforums.com/t/closed-mod-xposed-magisk-android-16-compatible-pixel-xpert-system-modifications-for-pixel-phones-12.4421743/post-90634455)). Therefore, this repository is archived. Feel free to fork it or use the codes for any purpose.
-
-
-### For Pixel Stock Android 12 and 13 (Up to Nov 2022 - AOSP 13R8):  
-[![Latest Release for A12 & A13 up to Nov 2022](https://img.shields.io/badge/Download-v2.4.1-blue)](https://github.com/siavash79/PixelXpert/releases/tag/v2.4.1)  
-
-### For Pixel Stock Android 13 (Dec 2022) to Android 16 (June 2025):  
-[![Latest Release A13 up to A16](https://img.shields.io/badge/Download-v4.3.0-blue)](https://github.com/siavash79/PixelXpert/releases/tag/v4.3.0)  
-
-### For Pixel Stock Android 16 QPR1 and newer:  
-[![Latest Release](https://img.shields.io/github/v/release/siavash79/PixelXpert?color=green&include_prereleases&label=Download%20Latest%20Stable)](https://github.com/siavash79/PixelXpert/releases/latest)
-[![Latest Canary Release](https://img.shields.io/badge/Download%20Latest-Canary-blue)](https://github.com/siavash79/PixelXpert/releases/tag/canary_builds)
-
-![Downloads - Stable channel](https://img.shields.io/github/downloads/siavash79/PixelXpert/total?color=red&label=Downloads%20-%20Stable%20Channel)
-
-
-
-[![Telegram URL](https://img.shields.io/badge/Telegram-Join-2CA5E?style=social&logo=telegram)](https://t.me/PixelXpert_Github)
-
 ![Header Image](https://github.com/siavash79/PixelXpert/blob/canary/.github/PixelXpert_Banner_1280.jpg?raw=true)
 
-This is a mixed Xposed+Magisk module, which is made to allow customizations that are not originally designed in AOSP (Android Open Source Project). Please read thorough below before reaching to download links
+<h1 align="center">PixelXpert for Android 17 (Baklava)</h1>
+
+<div align="center">
+  <strong>A powerful mixed Xposed+Magisk/KernelSU module for ultimate Google Pixel customizations.</strong>
+</div>
+<br>
+
 <hr>
 
-### **Features:**
-Currently, PixelXpert offers customizations on different aspects of system framework and SystemUI, including:
-- Status bar
-- Quick Settings panel
-- Lock screen
-- Notifications
-- Gesture Navigations
-- Phone & Dialer
-- Hotspot
-- Package Manager
-- Screen properties
+This is a community-continued port of the original **PixelXpert** module, officially updated and re-engineered to fully support **Android 17 (Baklava)**. PixelXpert allows for deep system customizations that are not natively available in AOSP (Android Open Source Project).
+
+> [!NOTE]  
+> This repository is a continuation of the original project which was archived. The codebase has been migrated to AGP 8+ and JDK 21 to support the latest Android 17 APIs!
+
 <hr>
 
-### **Compatibility:**
-PixelXpert is ONLY compatible with pixel stock firmware on Google Pixel devices. Any custom ROM (including PE, PE plus, pixel plus ui and etc) or stock ROM outside stock pixel firmware on Google pixel devices (e.g. OneUI on Samsung, MIUI on Xiaomi and etc) is not supported and may not be fully (or even at all) compatible.
+### 🌟 **Features:**
+Currently, PixelXpert offers customizations on different aspects of the system framework and SystemUI, including:
+- **Status bar**: Clock position, icons, network traffic, etc.
+- **Quick Settings panel**: Custom layout, tiles, and aesthetics.
+- **Lock screen**: Double-tap to wake, lockscreen shortcuts.
+- **Notifications**: Advanced notification management.
+- **Gesture Navigations**: Custom actions and tweaks.
+- **Phone & Dialer**: Call recording, UI changes.
+- **Hotspot & Tethering**
+- **Package Manager**
+- **Screen properties**
 
-Here is the compatibility chart according to different android versions and QPRs:
-
-- Android 12/12.1 and 13 (up to Nov 2022): [final version: v2.4.1](https://github.com/siavash79/PixelXpert/releases/tag/v2.4.1).
-- Android 13 stable QPR3 to Android 16 (June 2022): [final version: v.4.3.0](https://github.com/siavash79/PixelXpert/releases/tag/v4.3.0).
-- Android 16 stable QPR1 and newer: [latest stable version](https://github.com/siavash79/PixelXpert/releases/latest)
 <hr>
 
-### **Prerequisites:**
-- Compatible ROM (see Compatibility text above)
-- Device Rooted with Magisk 24.2+ or KSU
-- LSPosed (Zygisk Version preferred) (For Android 14+ use [LSPosed fork by JingMatrix](https://github.com/JingMatrix/LSPosed/releases))
+### 📱 **Compatibility:**
+PixelXpert is **ONLY** compatible with **Pixel Stock Firmware** on Google Pixel devices. Any custom ROM (including PE, PE Plus, Pixel Plus UI, etc.) or stock ROM outside of Google Pixel devices (e.g., OneUI on Samsung, MIUI on Xiaomi, etc.) is not supported and may result in bootloops or bugs.
+
+**Supported Android Versions:**
+- ✅ **Android 17 (Baklava)** (This Repository)
+- ⚠️ Android 16 (Supported, but untested on this branch)
+- ❌ For Android 15 and below, please use the [original repository](https://github.com/siavash79/PixelXpert).
+
 <hr>
 
-### **How to install:**
-- Download the stable magisk module according to your firmware as mentioned above 
-- Install in magisk/KSU
-- Reboot (no bootloops are expected)
-- Open PixelXpert app and apply changes
+### 🛠️ **Prerequisites:**
+1. A compatible Google Pixel device running **Android 17**.
+2. Device Rooted with **Magisk 26+**, **KernelSU (KSU)**, or **APatch**.
+3. **LSPosed** (Zygisk Version preferred).
 
-P.S. For KSU, there is an extra step of granting root access to PixelXpert as it doesn't request automatically as in Magisk
 <hr>
 
-### **Release Variants:**  
-The module is also released in 2 flavors with different manual download and update procedures. But both can utilize automated updates through magisk manager, or through in-app updater (for canary, updates will not count against the module's download count).
+### 🚀 **How to Install:**
+1. Download the latest stable module `PixelXpert.zip`.
+2. Install the zip file via **Magisk**, **KernelSU**, or **APatch** modules tab.
+3. **Reboot** your device.
+4. Open the **LSPosed** manager application.
+5. Enable the **PixelXpert** module in LSPosed and ensure system apps (System Framework, System UI, etc.) are checked.
+6. **Reboot** your device one more time.
+7. Open the PixelXpert app from your app drawer and apply your desired changes!
 
-<ins>Stable release:</ins> 
-- Manual Install/Update: through repository's Github release page (link below) AND through in-app updater
+> [!TIP]
+> For **KernelSU / APatch**, if you installed the APK manually, you may need to grant Root access to the PixelXpert app manually in the KSU/APatch manager.
 
-<ins>Canary release:</ins>
-- Manual Install/Update: through repository's Actions page and [telegram channel](https://t.me/PixelXpert_Github) (latest version is available from [here](https://github.com/siavash79/PixelXpert/releases/tag/canary_builds) also)
+### 🙏 **Credits / Thanks:**
+This project would not be possible without the massive foundation laid by the original developers and the Android modding community.
 
-*No matter which flavor you're on, you can always switch to the other one with in-app updater
-<hr>
-
-### **Translations:**  
-[![Crowdin](https://badges.crowdin.net/aospmods/localized.svg)](https://crowdin.com/project/aospmods)  
-Want to help translate PixelXpert to your language? Visit [Crowdin](https://crowdin.com/project/aospmods)
-<hr>
-
-### **Donations:**
-This project is open source and free for usage, build or copy. However, if you really feel like it, you can donate to your favorite charity on our behalf, or help funding education for children in need, at [Child Foundation](https://mycf.childfoundation.org/s/donate)
-<hr>
-
-### **Credits / Thanks:**
+- **Original Creators**: [@siavash79](https://github.com/siavash79) & @ElTifo
 - Android Team
 - @topjohnwu for Magisk
 - @rovo89 for Xposed
 - Team LSPosed
 - apsun@github for remote-preferences
 - @nijel8 for double-tap to wake
-
+- Fork developer
+- @zkvich, zakizakov
 
 **UI design:**  
 - @Mahmud0808  
 
 **Graphic design:**  
 - JstormZx@Telegram (Icon and Banner) 
-- RKBDI@Telegram  (Icon)
+- RKBDI@Telegram (Icon)
 
-**Brought to you by:**
-@siavash79 & @ElTifo
 <hr>
+<div align="center">
+  <i>Built with ❤️ for the Android Modding Community</i>
+</div>
