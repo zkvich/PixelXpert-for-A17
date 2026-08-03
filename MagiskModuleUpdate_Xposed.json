@@ -1,6 +1,6 @@
 {
-  "version": "canary-499",
-  "versionCode": 499,
-  "zipUrl": "https://github.com/siavash79/PixelXpert/releases/download/canary_builds/PixelXpert.zip",
-  "changelog": "https://raw.githubusercontent.com/siavash79/PixelXpert/canary/CanaryChangelog.md"
+    "version": "1.0.1",
+    "versionCode": 480,
+    "zipUrl": "https://github.com/siavash79/PixelXpert/releases/download/v1.0.1/PixelXpert.zip",
+    "changelog": "https://raw.githubusercontent.com/siavash79/PixelXpert/stable/MagiskChangelog.md"
 }
