@@ -1,7 +1,2 @@
-cp app\release\PixelXpert.apk MagiskModBase\system\priv-app\PixelXpert
-
-cd MagiskModBase
-
-zip -r -9 -q ..\PixelXpert.zip *.*
-
-rm -Rf system\priv-app\PixelXpert\PixelXpert.apk
+powershell -Command "Copy-Item -Path app\build\outputs\apk\release\PixelXpert.apk -Destination MagiskModBase\system\priv-app\PixelXpert\ -Force; Compress-Archive -Path MagiskModBase\* -DestinationPath PixelXpert.zip -Force; Remove-Item MagiskModBase\system\priv-app\PixelXpert\PixelXpert.apk -Force"
+echo "Magisk Module created: PixelXpert.zip"

@@ -1,4 +1,4 @@
-![Header Image](https://github.com/siavash79/PixelXpert/blob/canary/.github/PixelXpert_Banner_1280.jpg?raw=true)
+﻿![Header Image](https://github.com/siavash79/PixelXpert/blob/canary/.github/PixelXpert_Banner_1280.jpg?raw=true)
 
 <h1 align="center">PixelXpert for Android 17 (Baklava)</h1>
 
@@ -6,6 +6,13 @@
   <strong>A powerful mixed Xposed+Magisk/KernelSU module for ultimate Google Pixel customizations.</strong>
 </div>
 <br>
+
+<div align="center">
+
+[![Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/PixelXpert?color=green&include_prereleases&label=Download%20Latest%20Stable)](https://github.com/YOUR_USERNAME/PixelXpert/releases/latest)
+[![Telegram URL](https://img.shields.io/badge/Telegram-Join-2CA5E?style=social&logo=telegram)](https://t.me/PixelXpert_Github)
+
+</div>
 
 <hr>
 
@@ -48,7 +55,7 @@ PixelXpert is **ONLY** compatible with **Pixel Stock Firmware** on Google Pixel 
 <hr>
 
 ### 🚀 **How to Install:**
-1. Download the latest stable module `PixelXpert.zip`.
+1. Download the latest stable module `PixelXpert.zip` from the [Releases page](https://github.com/YOUR_USERNAME/PixelXpert/releases/latest).
 2. Install the zip file via **Magisk**, **KernelSU**, or **APatch** modules tab.
 3. **Reboot** your device.
 4. Open the **LSPosed** manager application.
@@ -58,6 +65,14 @@ PixelXpert is **ONLY** compatible with **Pixel Stock Firmware** on Google Pixel 
 
 > [!TIP]
 > For **KernelSU / APatch**, if you installed the APK manually, you may need to grant Root access to the PixelXpert app manually in the KSU/APatch manager.
+
+<hr>
+
+### 🌍 **Translations:**  
+[![Crowdin](https://badges.crowdin.net/aospmods/localized.svg)](https://crowdin.com/project/aospmods)  
+Want to help translate PixelXpert to your language? Visit [Crowdin](https://crowdin.com/project/aospmods)
+
+<hr>
 
 ### 🙏 **Credits / Thanks:**
 This project would not be possible without the massive foundation laid by the original developers and the Android modding community.
@@ -69,8 +84,6 @@ This project would not be possible without the massive foundation laid by the or
 - Team LSPosed
 - apsun@github for remote-preferences
 - @nijel8 for double-tap to wake
-- Fork developer
-- @zkvich, zakizakov
 
 **UI design:**  
 - @Mahmud0808  
